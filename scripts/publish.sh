@@ -20,4 +20,6 @@ git -C "$site" add -A
 git -C "$site" -c user.name="$(git config user.name)" -c user.email="$(git config user.email)" \
   commit -qm "Publish $(git rev-parse --short HEAD)"
 git -C "$site" push -qf "$(git remote get-url origin)" gh-pages
+# With Actions off, a push alone does not start a Pages build.
+gh api -X POST 'repos/{owner}/{repo}/pages/builds' --silent
 echo "Published. GitHub Pages updates in about a minute."

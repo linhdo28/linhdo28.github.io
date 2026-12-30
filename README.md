@@ -32,4 +32,7 @@ pnpm test:e2e
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 3. Every push to `main` is tested and then published.
 
+If GitHub's runners are unavailable, register a self-hosted runner and start the
+workflow by hand with its label: `gh workflow run deploy.yml -f runner=<label>`.
+
 Created in [T3 Code](https://t3.codes).

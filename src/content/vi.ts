@@ -37,7 +37,7 @@ export const vi: Content = {
       {
         id: "portfolio",
         title: "Portfolio này",
-        description: "Web tĩnh song ngữ, có dark mode, test tự động và deploy bằng CI.",
+        description: "Web tĩnh song ngữ, có dark mode, test tự động trước khi publish.",
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
         status: "live",
         href: profile.repo,
@@ -57,7 +57,7 @@ export const vi: Content = {
       { name: "Render tĩnh", detail: "Next.js xuất sẵn HTML lúc build, không cần server." },
       { name: "An toàn kiểu", detail: "Nội dung hai ngôn ngữ dùng chung một kiểu TypeScript, thiếu trường nào là build lỗi." },
       { name: "Kiểm thử", detail: "Vitest cho nội dung, Playwright cho trang đã build." },
-      { name: "CI/CD", detail: "GitHub Actions chạy lint, kiểm tra kiểu, test rồi mới deploy." },
+      { name: "Phát hành", detail: "Một script chạy lint, kiểm tra kiểu và test, đạt hết mới publish." },
     ],
   },
   footer: { contact: "Liên hệ" },

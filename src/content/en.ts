@@ -37,7 +37,7 @@ export const en: Content = {
       {
         id: "portfolio",
         title: "This portfolio",
-        description: "A bilingual static site with dark mode, automated tests and CI deployment.",
+        description: "A bilingual static site with dark mode, automated tests before every release.",
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
         status: "live",
         href: profile.repo,
@@ -57,7 +57,7 @@ export const en: Content = {
       { name: "Static rendering", detail: "Next.js writes the HTML at build time, so there is no server." },
       { name: "Type safety", detail: "Both languages share one TypeScript type; a missing field fails the build." },
       { name: "Testing", detail: "Vitest for the content, Playwright against the built site." },
-      { name: "CI/CD", detail: "GitHub Actions lints, type-checks and tests before it deploys." },
+      { name: "Releases", detail: "One script lints, type-checks and tests, and publishes only if all pass." },
     ],
   },
   footer: { contact: "Contact" },

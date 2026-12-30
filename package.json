@@ -9,7 +9,8 @@
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run src",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "site:publish": "scripts/publish.sh"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
